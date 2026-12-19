@@ -1,0 +1,136 @@
+/* =========================================================
+   Toc a la Terra — Aspecte net i moviment suau (s'afegeix a site.css)
+   Marrons i color paper del logo. Sense daurats ni línies.
+   ========================================================= */
+:root { --ease-out: cubic-bezier(.22, 1, .36, 1); --paper: #f4ede2; --ink: #2f1d10; }
+html:not(.js) .reveal { opacity: 1; transform: none; }
+
+/* ---------- Fora línies i adorns ---------- */
+.divider, .eyebrow, .page-hero .pill, .dish__dots, .menu-category__head::after,
+.menu-category__head .icon, .feature__icon, .nav__link::after { display: none; }
+.panel, .menu-row, .hours li, .site-footer, .footer-bottom, .site-header, .menu-nav, .mobile-menu,
+.map, .split__media, .wide-photo, .callout, .note, .status, .socials a, .menu-nav a, .allergen, .success { border: 0; }
+.panel { background: none; backdrop-filter: none; }
+.allergen__dot { box-shadow: none; }
+.section--wood { background-image: none; }
+.btn { border-radius: 8px; }
+.btn--primary { box-shadow: none; }
+.btn:hover { transform: none; }
+
+/* ---------- Capçalera ---------- */
+.site-header { background: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; }
+.site-header.is-scrolled, .site-header:has(.mobile-menu.is-open) { background: var(--dark); }
+.nav__link[aria-current="page"] { color: var(--accent); }
+@media (max-width: 560px) { .site-header .brand__tag { display: none; } .site-header .brand__name { font-size: 1.2rem; } }
+
+/* ---------- Seccions color paper ---------- */
+.section--paper {
+  --light: #2f1d10; --cream: #573512; --accent: #7a431d; --accent-2: #573512;
+  --muted: rgba(47,29,16,.82); --faint: rgba(47,29,16,.68); --surface-2: #ead9c2; --danger: #96301f;
+  background: var(--paper); color: var(--ink);
+}
+.section--paper .btn--primary { background: #573512; color: var(--paper); }
+.section--paper .btn--primary:hover { background: #3f260c; }
+.section--paper .btn--whatsapp { background: #25d366; color: #0b2a17; }
+.section--paper .panel--lg { background: #fbf7f0; box-shadow: none; }
+.section--paper .field label { color: var(--ink); }
+.section--paper .field input, .section--paper .field select, .section--paper .field textarea { background: #fff; border: 1px solid #a98f70; border-radius: 8px; color-scheme: light; }
+.section--paper .allergen { color: var(--ink); background: rgba(87,53,18,.07); }
+.section--paper .menu-list { padding-inline: 0; }
+.section--paper .hours li.is-today { background: var(--surface-2); }
+.section--paper .hours li.is-today .hours__day::after, .section--paper .callout__icon { background: #573512; color: var(--paper); }
+.section--paper .callout { background: var(--surface-2); box-shadow: none; }
+.section--paper .success { background: #fbf7f0; }
+.section--paper .success__summary { background: var(--surface-2); }
+.menu-row { padding: 1.15rem 0; }
+.menu-row__name { font-family: var(--serif); font-size: 1.1rem; }
+.menu-category__head h2 { font-size: clamp(1.7rem, 7vw, 2.4rem); }
+.menu-nav a.is-active { color: var(--ink); }
+
+/* ---------- Portada ---------- */
+.hero { display: flex; align-items: flex-end; text-align: left; min-height: 92vh; min-height: 92svh; padding: calc(var(--nav-h) + 2rem) 0 4.5rem; }
+.hero__bg { background-position: center 60% !important; }
+.hero__bg::after { background: linear-gradient(to bottom, rgba(28,16,8,.65) 0%, transparent 22%), linear-gradient(to top, rgba(28,16,8,.92) 0%, rgba(28,16,8,.55) 45%, rgba(28,16,8,.2) 100%); }
+.hero .hero__content { width: 100%; max-width: var(--max); margin: 0 auto; }
+.hero__title { margin: 0 0 .75rem; max-width: 9em; line-height: 1; }
+.hero__lead { font-style: normal; margin: 0 0 2rem; max-width: 24ch; font-size: clamp(1.15rem, 2.4vw, 1.6rem); }
+.hero__actions { justify-content: flex-start; align-items: center; gap: 1.75rem; }
+.textlink { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+
+/* ---------- Blocs de l'inici ---------- */
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 6rem); align-items: center; }
+.duo--flip > figure { order: 2; }
+.duo figure { margin: 0; overflow: hidden; border-radius: 8px; aspect-ratio: 4 / 5; }
+.duo img { width: 100%; height: 100%; object-fit: cover; }
+.duo h2, .carta-index h2 { font-size: clamp(2.1rem, 5vw, 3.4rem); margin-bottom: 1.25rem; }
+.duo p { color: var(--muted); font-size: 1.12rem; max-width: 34ch; margin-bottom: 1.5rem; }
+.duo .actions { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center; }
+@media (max-width: 800px) { .duo { grid-template-columns: 1fr; } .duo--flip > figure { order: 0; } .duo figure { aspect-ratio: 1; } }
+
+.carta-index { text-align: center; }
+.carta-index ul { list-style: none; margin: 2.5rem auto; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: .5rem 3rem; max-width: 760px; }
+.carta-index li a { display: block; padding: .6rem 0; font: italic 400 clamp(1.6rem, 4.5vw, 2.6rem)/1.25 var(--serif); color: var(--light); transition: color .3s; }
+.carta-index li a:hover { color: var(--accent); }
+@media (max-width: 560px) { .carta-index ul { grid-template-columns: 1fr; } }
+
+/* ---------- Moviment suau ---------- */
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes settle { from { transform: scale(1.08); } to { transform: none; } }
+.js .hero__content > *, .js .page-hero__content > * { animation: rise .9s var(--ease-out) both; }
+.js .hero__content > :nth-child(2) { animation-delay: .12s; }
+.js .hero__content > :nth-child(3) { animation-delay: .24s; }
+.js .hero__bg { animation: settle 2.4s var(--ease-out) both; }
+.duo img { transition: transform 1.2s var(--ease-out); }
+.duo figure:hover img { transform: scale(1.04); }
+
+/* ---------- Botó de reserva sempre a mà (mòbil) ---------- */
+.dock { position: fixed; z-index: 45; left: 0; right: 0; bottom: 0; display: none; gap: .5rem; padding: .6rem .75rem calc(.6rem + env(safe-area-inset-bottom)); background: var(--dark); box-shadow: 0 -8px 24px rgba(28,16,8,.35); transform: translateY(110%); visibility: hidden; transition: transform .4s var(--ease-out), visibility .4s; }
+.dock.is-on { transform: none; visibility: visible; }
+.dock .btn { min-height: 48px; padding: .6rem 1.2rem; }
+.dock .btn--primary { flex: 1; }
+@media (max-width: 700px) { .dock { display: flex; } }
+.section--paper .status { background: rgba(87,53,18,.08); }
+.section--paper .status.is-open { color: #3d5a1e; }
+.menu-row__top { justify-content: space-between; gap: 1rem; }
+
+/* ---------- Obert / tancat només entrar ---------- */
+.hero__status { margin: 0 0 1.25rem; }
+.hero .status { font-size: .92rem; padding: .55rem 1.1rem; background: var(--paper); color: var(--ink); }
+.hero .status.is-open { color: #2f4a14; }
+.hero .status.is-open::before { background: #4f8a1f; }
+.hero .status.is-closed { color: #8a2819; }
+.hero .status.is-closed::before { background: #a8321f; }
+
+/* ---------- El nom, amb joc ---------- */
+.wordmark { display: grid; grid-template-columns: auto auto; justify-content: start; align-items: end; column-gap: .16em; margin: 0 0 1.25rem; font-size: clamp(4.4rem, min(23vw, 19vh), 7.8rem); line-height: .86; letter-spacing: -.025em; color: #fff; }
+.wordmark__ala { font-style: italic; font-weight: 400; font-size: .46em; line-height: 1; color: var(--accent); padding-bottom: .12em; transform: rotate(-6deg); }
+.wordmark__terra { grid-column: 1 / -1; padding-left: .42em; }
+.js .wordmark > span { animation: rise 1s var(--ease-out) both; }
+.js .wordmark__toc { animation-delay: .15s; }
+.js .wordmark__terra { animation-delay: .35s; }
+.js .wordmark__ala { animation-name: tilt; animation-delay: .65s; }
+@keyframes tilt { from { opacity: 0; transform: rotate(8deg) translateY(-14px); } to { opacity: 1; transform: rotate(-6deg); } }
+.js .hero__content > .wordmark { animation: none; }
+.js .hero__content > :nth-child(3) { animation-delay: .5s; }
+.js .hero__content > :nth-child(4) { animation-delay: .65s; }
+.site-header .brand__name { font-style: italic; }
+/* Mapa: el boto va a dalt perque no tapi el marcador ni el credit */
+.map__cta { top: .7rem; bottom: auto; right: .7rem; }
+.map__credit { text-decoration: underline; z-index: 1; }
+@media (max-width: 760px) {
+  .map { aspect-ratio: auto; overflow: visible; background: none; margin-inline: -1rem; }
+  .map img { height: auto; aspect-ratio: 1; object-position: center; border-radius: 8px; }
+  .map:hover img { transform: none; }
+  .map__cta { position: static; display: flex; width: 100%; margin-top: .75rem; min-height: 48px; }
+  .map__credit { bottom: auto; top: .5rem; left: .5rem; }
+}
+
+/* ---------- Les coses es van posant en baixar ----------
+   Les classes les posa motion.js: sense JavaScript tot es veu. */
+.js .reveal { opacity: 1; transform: none; }
+.anim { opacity: 0; translate: 0 48px; }
+.anim--left { translate: -40px 0; }
+.anim--right { translate: 40px 0; }
+.anim.in { opacity: 1; translate: 0 0; transition: opacity .8s var(--ease-out) var(--d, 0ms), translate .9s var(--ease-out) var(--d, 0ms); }
+.anim-photo img { clip-path: inset(100% 0 0 0 round 8px); scale: 1.15; }
+.anim-photo.in img { clip-path: inset(0 0 0 0 round 8px); scale: 1; transition: clip-path 1.1s var(--ease-out) var(--d, 0ms), scale 1.6s var(--ease-out) var(--d, 0ms); }

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservar taula · Toc a la Terra, Vic</title>
+    <meta name="description" content="Reserva taula a Toc a la Terra, restaurant de cuina de proximitat a Vic.">
+    <meta name="theme-color" content="#2a1a10">
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Reservar taula · Toc a la Terra, Vic">
+    <meta property="og:description" content="Reserva taula a Toc a la Terra, restaurant de cuina de proximitat a Vic.">
+    <meta property="og:image" content="assets/img/logo.jpg">
+    <meta property="og:locale" content="ca_ES">
+    <link rel="stylesheet" href="assets/css/fonts.css">
+    <link rel="stylesheet" href="assets/css/site.css">
+    <link rel="stylesheet" href="assets/css/motion.css">
+    <script>document.documentElement.classList.add("js")</script>
+</head>
+<body data-page="reserva">
+
+    <a href="#main" class="skip-link">Salta al contingut</a>
+
+    <header class="site-header">
+        <div class="container nav">
+            <a href="index.html" class="brand" aria-label="Toc a la Terra, pàgina d’inici">
+                <img class="brand__logo" src="assets/img/logo.jpg" alt="" width="52" height="52">
+                <span>
+                    <span class="brand__name">Toc a la Terra</span>
+                    <span class="brand__tag">Restaurant · Vic</span>
+                </span>
+            </a>
+
+            <nav aria-label="Navegació principal">
+                <ul class="nav__links">
+                    <li><a href="index.html" class="nav__link" data-nav="inici">Inici</a></li>
+                    <li><a href="nosaltres.html" class="nav__link" data-nav="nosaltres">Sobre nosaltres</a></li>
+                    <li><a href="carta.html" class="nav__link" data-nav="carta">La carta</a></li>
+                    <li><a href="horaris.html" class="nav__link" data-nav="horaris">Horaris i ubicació</a></li>
+                    <li><a href="reserva.html" class="btn btn--primary btn--sm" data-nav="reserva">Reservar taula</a></li>
+                </ul>
+            </nav>
+
+            <button class="nav__toggle" type="button" aria-label="Obrir el menú" aria-expanded="false" aria-controls="mobile-menu">
+                <svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+            </button>
+        </div>
+
+        <nav id="mobile-menu" class="mobile-menu" aria-label="Navegació mòbil">
+        <a href="index.html" data-nav="inici">Inici</a>
+        <a href="nosaltres.html" data-nav="nosaltres">Sobre nosaltres</a>
+        <a href="carta.html" data-nav="carta">La carta</a>
+        <a href="horaris.html" data-nav="horaris">Horaris i ubicació</a>
+        <a href="reserva.html" class="btn btn--primary btn--block" data-nav="reserva">Reservar taula</a>
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <section class="page-hero">
+            <div class="page-hero__bg" style="background-image: url('assets/img/facade.jpg');"></div>
+            <div class="page-hero__content container container--narrow">
+                <span class="pill">Reserva online</span>
+                <h1 class="page-hero__title">Assegura la teva taula</h1>
+                <p class="page-hero__lead">Omple el formulari i envia'ns la reserva per WhatsApp. Te la confirmarem pel mateix xat.</p>
+            </div>
+        </section>
+
+        <section class="section section--paper">
+            <div class="container container--narrow">
+                <div class="panel panel--lg">
+
+                    <div id="booking-success" class="success" hidden aria-live="polite">
+                        <div class="success__icon"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.3A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .8a5 5 0 0 1-2.7-2.7l.8-1-1-2z"/></svg></div>
+                        <h2>Últim pas: envia-la per WhatsApp</h2>
+                        <p>S'ha obert el WhatsApp amb la reserva ja escrita. Només cal que premis <strong>Enviar</strong>. Et confirmarem la taula pel mateix xat.</p>
+                        <ul id="booking-summary" class="success__summary"></ul>
+                        <a id="booking-wa" class="btn btn--whatsapp" href="#" target="_blank" rel="noopener">
+                            <svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.3A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .8a5 5 0 0 1-2.7-2.7l.8-1-1-2z"/></svg> Obrir WhatsApp i enviar
+                        </a>
+                        <p class="success__small">No s'ha obert? Prem el botó de dalt.</p>
+                        <button type="button" id="booking-again" class="link-btn">Fer una altra reserva</button>
+                    </div>
+
+                    <form id="booking-form" class="form" novalidate data-whatsapp="34613321037">
+                        <div class="form__row form__row--3">
+                            <div class="field">
+                                <label for="reserve-date">Data</label>
+                                <input type="date" id="reserve-date" name="date" required>
+                                <p id="date-hint" class="field__hint" aria-live="polite"></p>
+                            </div>
+                            <div class="field">
+                                <label for="reserve-time">Hora</label>
+                                <select id="reserve-time" name="time" required disabled>
+                                    <option value="">Tria primer una data</option>
+                                </select>
+                            </div>
+                            <div class="field">
+                                <label for="reserve-guests">Comensals</label>
+                                <select id="reserve-guests" name="guests" required>
+                                    <option value="1">1 persona</option>
+                                    <option value="2" selected>2 persones</option>
+                                    <option value="3">3 persones</option>
+                                    <option value="4">4 persones</option>
+                                    <option value="5">5 persones</option>
+                                    <option value="6">6 persones</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form__row form__row--2">
+                            <div class="field">
+                                <label for="reserve-name">Nom i cognoms</label>
+                                <input type="text" id="reserve-name" name="name" required autocomplete="name" placeholder="Ex. Marc Soler">
+                            </div>
+                            <div class="field">
+                                <label for="reserve-phone">Telèfon mòbil</label>
+                                <input type="tel" id="reserve-phone" name="phone" required autocomplete="tel" inputmode="tel" pattern="[+0-9 ]{9,}" placeholder="+34 600 000 000">
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="reserve-email">Correu electrònic (opcional)</label>
+                            <input type="email" id="reserve-email" name="email" autocomplete="email" placeholder="nom@exemple.cat">
+                        </div>
+
+                        <div class="field">
+                            <label for="reserve-notes">Comentaris, al·lèrgies o intoleràncies (opcional)</label>
+                            <textarea id="reserve-notes" name="notes" rows="3" placeholder="Al·lèrgies, cadira per a nadó, preferència de taula..."></textarea>
+                        </div>
+
+                        <label class="check">
+                            <input type="checkbox" name="privacy" required>
+                            <span>He llegit i accepto la <a href="privacitat.html" target="_blank">política de privacitat</a>. Les dades s'utilitzaran únicament per gestionar la reserva i s'enviaran pel teu WhatsApp.</span>
+                        </label>
+
+                        <label class="check" id="health-check" hidden>
+                            <input type="checkbox" name="health">
+                            <span>Consento expressament que el restaurant tracti la informació sobre al·lèrgies, intoleràncies o salut que he escrit als comentaris, només per atendre aquesta reserva.</span>
+                        </label>
+
+                        <button type="submit" class="btn btn--primary btn--block">
+                            <svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.3A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .8a5 5 0 0 1-2.7-2.7l.8-1-1-2z"/></svg> Reservar per WhatsApp
+                        </button>
+                    </form>
+                </div>
+
+                <div class="callout mt-2">
+                    <span class="callout__icon"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+                    <div class="callout__text">
+                        <p class="callout__title">Grups de més de 6 persones o reserves per al mateix dia</p>
+                        <p>Truca'ns i t'atendrem directament.</p>
+                    </div>
+                    <a href="tel:+34613321037" class="btn btn--primary callout__btn"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg> +34 613 32 10 37</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="brand">
+                        <img class="brand__logo" src="assets/img/logo.jpg" alt="" width="52" height="52">
+                        <span class="brand__name">Toc a la Terra</span>
+                    </a>
+                    <p>Cuina de proximitat, fusta, pedra i caliu al barri antic de Vic.</p>
+                </div>
+
+                <div>
+                    <h3>Navega</h3>
+                    <ul>
+                        <li><a href="index.html">Inici</a></li>
+                        <li><a href="nosaltres.html">Sobre nosaltres</a></li>
+                        <li><a href="carta.html">La carta</a></li>
+                        <li><a href="horaris.html">Horaris i ubicació</a></li>
+                        <li><a href="reserva.html">Reservar taula</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Horari</h3>
+                    <ul>
+                        <li>Dilluns: tancat</li>
+                        <li>Dt., dc. i dg.: 13:00 – 15:30</li>
+                        <li>Dj. a ds.: 13:00 – 15:30<br>i 20:30 – 23:30</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Contacte</h3>
+                    <ul>
+                        <li>Carrer de Sant Miquel dels Sants, 5<br>08500 Vic, Barcelona</li>
+                        <li><a href="tel:+34613321037">+34 613 32 10 37</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 Toc a la Terra Restaurant (Vic). Tots els drets reservats.</span>
+                <span class="footer-legal"><a href="avis-legal.html">Avís legal</a> · <a href="privacitat.html">Privacitat</a> · <a href="cookies.html">Cookies</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/site.js" charset="utf-8"></script>
+    <script src="assets/js/motion.js" charset="utf-8"></script>
+</body>
+</html>
