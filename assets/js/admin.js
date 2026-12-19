@@ -37,10 +37,13 @@
       else if (k === "value") e.value = v;
       else e.setAttribute(k, v === true ? "" : v);
     });
-    [].concat(kids == null ? [] : kids).forEach(function (c) {
-      if (c == null || c === false) return;
-      e.appendChild(typeof c === "string" ? d.createTextNode(c) : c);
-    });
+    (function add(list) {
+      [].concat(list == null ? [] : list).forEach(function (c) {
+        if (c == null || c === false) return;
+        if (Array.isArray(c)) { add(c); return; }
+        e.appendChild(typeof c === "string" ? d.createTextNode(c) : c);
+      });
+    })(kids);
     return e;
   }
   function clone(o) { return JSON.parse(JSON.stringify(o)); }
