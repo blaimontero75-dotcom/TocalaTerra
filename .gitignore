@@ -3,3 +3,7 @@
 .playwright-mcp/
 dist/
 *.zip
+.supabase-db-password
+supabase/.temp/
+supabase/.env*
+.admin-temp-password

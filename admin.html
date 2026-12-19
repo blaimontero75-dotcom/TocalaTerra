@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administració · Toc a la Terra</title>
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#2a1a10">
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
+    <link rel="stylesheet" href="assets/css/fonts.css">
+    <link rel="stylesheet" href="assets/css/site.css">
+    <link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body data-page="admin">
+
+    <header class="adm-top">
+        <a href="index.html" class="adm-brand" aria-label="Tornar a la web">
+            <img src="assets/img/logo.jpg" alt="" width="44" height="44">
+            <span>Administració</span>
+        </a>
+        <div class="adm-top__right" id="adm-session" hidden>
+            <span id="adm-user"></span>
+            <button type="button" class="adm-link" id="adm-logout">Sortir</button>
+        </div>
+    </header>
+
+    <main class="adm-main">
+
+        <!-- Entrada -->
+        <section id="adm-login" class="adm-card adm-card--narrow">
+            <h1>Entrar</h1>
+            <p class="adm-help">Aquesta zona és només per a qui gestiona la web.</p>
+            <form id="adm-login-form" novalidate>
+                <label class="adm-field">
+                    <span>Correu</span>
+                    <input type="email" id="adm-email" autocomplete="username" required>
+                </label>
+                <label class="adm-field">
+                    <span>Contrasenya</span>
+                    <input type="password" id="adm-pass" autocomplete="current-password" required>
+                </label>
+                <p class="adm-msg" id="adm-login-msg" role="alert"></p>
+                <button type="submit" class="adm-btn adm-btn--main adm-btn--block">Entrar</button>
+            </form>
+            <p class="adm-help"><a href="index.html">← Tornar a la web</a></p>
+        </section>
+
+        <!-- Editor -->
+        <section id="adm-app" hidden>
+            <nav class="adm-tabs" id="adm-tabs" role="tablist" aria-label="Apartats">
+                <button type="button" role="tab" data-tab="menu">Carta</button>
+                <button type="button" role="tab" data-tab="hours">Horaris</button>
+                <button type="button" role="tab" data-tab="contact">Contacte</button>
+                <button type="button" role="tab" data-tab="texts">Textos</button>
+                <button type="button" role="tab" data-tab="theme">Colors</button>
+                <button type="button" role="tab" data-tab="photos">Fotos</button>
+                <button type="button" role="tab" data-tab="account">Contrasenya</button>
+            </nav>
+
+            <div id="adm-panel" class="adm-panel"></div>
+
+            <div class="adm-savebar" id="adm-savebar" hidden>
+                <span id="adm-savemsg" role="status"></span>
+                <button type="button" class="adm-btn adm-btn--main" id="adm-save">Desar els canvis</button>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/content.js" charset="utf-8"></script>
+    <script src="assets/js/admin.js" charset="utf-8"></script>
+</body>
+</html>

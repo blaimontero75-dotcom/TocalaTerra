@@ -104,7 +104,7 @@
                             </div>
                         </div>
                         <p style="margin-bottom:1.25rem"><span class="status" data-open-status>Consultant l'horari…</span></p>
-                    <ul class="hours">
+                    <ul class="hours" data-hours-list>
                         <li data-day="1"><span class="hours__day">Dilluns</span><span class="badge-closed">Tancat</span></li>
                         <li data-day="2"><span class="hours__day">Dimarts</span><span class="hours__time"><span>13:00 – 15:30</span></span></li>
                         <li data-day="3"><span class="hours__day">Dimecres</span><span class="hours__time"><span>13:00 – 15:30</span></span></li>
@@ -133,21 +133,21 @@
                                 <svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
                                 <div>
                                     <strong>Restaurant Toc a la Terra</strong>
-                                    <address style="font-style:normal">Carrer de Sant Miquel dels Sants, 5<br>08500 Vic, Barcelona</address>
+                                    <address style="font-style:normal" data-c="address">Carrer de Sant Miquel dels Sants, 5<br>08500 Vic, Barcelona</address>
                                 </div>
                             </li>
                             <li>
                                 <svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
                                 <div>
                                     <strong>Telèfon</strong>
-                                    <a href="tel:+34613321037">+34 613 32 10 37</a>
+                                    <a data-c="phone" href="tel:+34613321037">+34 613 32 10 37</a>
                                 </div>
                             </li>
                             <li>
                                 <svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>
                                 <div>
                                     <strong>Instagram</strong>
-                                    <a href="https://www.instagram.com/tocalaterra.restaurant/" target="_blank" rel="noopener">@tocalaterra.restaurant</a>
+                                    <a data-c="instagram" href="https://www.instagram.com/tocalaterra.restaurant/" target="_blank" rel="noopener">@tocalaterra.restaurant</a>
                                 </div>
                             </li>
                         </ul>
@@ -176,7 +176,7 @@
                         <img class="brand__logo" src="assets/img/logo.jpg" alt="" width="52" height="52">
                         <span class="brand__name">Toc a la Terra</span>
                     </a>
-                    <p>Cuina de proximitat, fusta, pedra i caliu al barri antic de Vic.</p>
+                    <p data-text="footer_text">Cuina de proximitat, fusta, pedra i caliu al barri antic de Vic.</p>
                 </div>
 
                 <div>
@@ -192,7 +192,7 @@
 
                 <div>
                     <h3>Horari</h3>
-                    <ul>
+                    <ul data-footer-hours>
                         <li>Dilluns: tancat</li>
                         <li>Dt., dc. i dg.: 13:00 – 15:30</li>
                         <li>Dj. a ds.: 13:00 – 15:30<br>i 20:30 – 23:30</li>
@@ -202,19 +202,21 @@
                 <div>
                     <h3>Contacte</h3>
                     <ul>
-                        <li>Carrer de Sant Miquel dels Sants, 5<br>08500 Vic, Barcelona</li>
-                        <li><a href="tel:+34613321037">+34 613 32 10 37</a></li>
+                        <li data-c="address">Carrer de Sant Miquel dels Sants, 5<br>08500 Vic, Barcelona</li>
+                        <li><a data-c="phone" href="tel:+34613321037">+34 613 32 10 37</a></li>
                     </ul>
                 </div>
             </div>
 
             <div class="footer-bottom">
                 <span>&copy; 2026 Toc a la Terra Restaurant (Vic). Tots els drets reservats.</span>
-                <span class="footer-legal"><a href="avis-legal.html">Avís legal</a> · <a href="privacitat.html">Privacitat</a> · <a href="cookies.html">Cookies</a></span>
+                <span class="footer-legal"><a href="avis-legal.html">Avís legal</a> · <a href="privacitat.html">Privacitat</a> · <a href="cookies.html">Cookies</a> · <a href="admin.html" class="footer-admin" rel="nofollow">Admin</a></span>
             </div>
         </div>
     </footer>
 
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/content.js" charset="utf-8"></script>
     <script src="assets/js/site.js" charset="utf-8"></script>
     <script src="assets/js/motion.js" charset="utf-8"></script>
 </body>

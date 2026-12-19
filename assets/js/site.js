@@ -7,19 +7,31 @@
   /* ---------- Horari (font \u00FAnica de veritat) ----------
      Clau = dia de la setmana de JS (0 = diumenge ... 6 = dissabte).
      Cada torn: [inici, fi] en format "HH:MM".                  */
-  var SCHEDULE = {
-    0: { lunch: ["13:00", "15:30"] },
+  var DEFAULT_SCHEDULE = {
+    0: { lunch: ["13:00", "15:30", "14:30"] },
     1: null, // dilluns tancat
-    2: { lunch: ["13:00", "15:30"] },
-    3: { lunch: ["13:00", "15:30"] },
-    4: { lunch: ["13:00", "15:30"], dinner: ["20:30", "23:30"] },
-    5: { lunch: ["13:00", "15:30"], dinner: ["20:30", "23:30"] },
-    6: { lunch: ["13:00", "15:30"], dinner: ["20:30", "23:30"] }
+    2: { lunch: ["13:00", "15:30", "14:30"] },
+    3: { lunch: ["13:00", "15:30", "14:30"] },
+    4: { lunch: ["13:00", "15:30", "14:30"], dinner: ["20:30", "23:30", "22:00"] },
+    5: { lunch: ["13:00", "15:30", "14:30"], dinner: ["20:30", "23:30", "22:00"] },
+    6: { lunch: ["13:00", "15:30", "14:30"], dinner: ["20:30", "23:30", "22:00"] }
   };
-  var SLOTS = {
-    lunch: ["13:00", "13:30", "14:00", "14:30"],
-    dinner: ["20:30", "21:00", "21:30", "22:00"]
-  };
+  /* Si l'administrador ha canviat els horaris (content.js), mana el que hi ha guardat */
+  var TC = window.TocContent;
+  function liveSchedule() {
+    return (TC && TC.schedule && TC.schedule()) || DEFAULT_SCHEDULE;
+  }
+  var SCHEDULE = liveSchedule();
+  /* Hores de reserva: cada mitja hora, des de l'obertura fins a l'ultima reserva */
+  function slotList(shift) {
+    var out = [];
+    var end = toMinutes(shift[2] || shift[1]);
+    for (var m = toMinutes(shift[0]); m <= end; m += 30) {
+      out.push(pad(Math.floor(m / 60)) + ":" + pad(m % 60));
+    }
+    return out;
+  }
+  function pad(n) { return n < 10 ? "0" + n : String(n); }
   var DAY_NAMES = ["diumenge", "dilluns", "dimarts", "dimecres", "dijous", "divendres", "dissabte"];
 
   function toMinutes(hhmm) {
@@ -78,21 +90,24 @@
       var idx = (today + d) % 7;
       if (SCHEDULE[idx]) {
         var when = d === 1 ? "dem\u00E0" : "el " + DAY_NAMES[idx];
-        return { open: false, text: "Tancat \u00B7 obrim " + when + " a les " + SCHEDULE[idx].lunch[0] };
+        return { open: false, text: "Tancat \u00B7 obrim " + when + " a les " + (SCHEDULE[idx].lunch || SCHEDULE[idx].dinner)[0] };
       }
     }
     return { open: false, text: "Tancat" };
   }
 
-  var status = currentStatus();
-  document.querySelectorAll("[data-open-status]").forEach(function (el) {
-    el.textContent = status.text;
-    el.classList.add(status.open ? "is-open" : "is-closed");
-  });
-
-  document.querySelectorAll('.hours li[data-day="' + today + '"]').forEach(function (li) {
-    li.classList.add("is-today");
-  });
+  function renderStatus() {
+    var status = currentStatus();
+    document.querySelectorAll("[data-open-status]").forEach(function (el) {
+      el.textContent = status.text;
+      el.classList.remove("is-open", "is-closed");
+      el.classList.add(status.open ? "is-open" : "is-closed");
+    });
+    document.querySelectorAll('.hours li[data-day="' + today + '"]').forEach(function (li) {
+      li.classList.add("is-today");
+    });
+  }
+  renderStatus();
 
   /* ---------- Animaci\u00F3 en apar\u00E8ixer ---------- */
   var reveals = document.querySelectorAll(".reveal");
@@ -111,6 +126,7 @@
   }
 
   /* ---------- Carta: pestanyes (nomes es veu la categoria seleccionada) ---------- */
+  function setupMenuTabs() {
   var menuNav = document.querySelector(".menu-nav");
   var menuLinks = document.querySelectorAll(".menu-nav a");
   if (menuNav && menuLinks.length) {
@@ -161,6 +177,18 @@
     var initial = location.hash ? location.hash.slice(1) : "";
     if (!initial || !show(initial, false)) show(cats[0].id, false);
   }
+  }
+  setupMenuTabs();
+
+  /* Quan arriba contingut nou de l'administrador, es torna a dibuixar tot el que depen d'ell */
+  if (TC && TC.onChange) {
+    TC.onChange(function () {
+      SCHEDULE = liveSchedule();
+      renderStatus();
+      setupMenuTabs();
+      if (window.__tocUpdateTimes) window.__tocUpdateTimes();
+    });
+  }
 
   /* ---------- Formulari de reserva ---------- */
   var form = document.getElementById("booking-form");
@@ -172,7 +200,6 @@
   var success = document.getElementById("booking-success");
   var summary = document.getElementById("booking-summary");
 
-  function pad(n) { return n < 10 ? "0" + n : String(n); }
   function isoDate(d) { return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
 
   var max = new Date(); max.setMonth(max.getMonth() + 3);
@@ -225,8 +252,8 @@
     var limit = isToday ? nowMin + 60 : -1; // avui: com a m\u00EDnim 1 h d'antelaci\u00F3
     var ok = function (s) { return toMinutes(s) > limit; };
 
-    addGroup("Dinar", SLOTS.lunch, ok);
-    if (day.dinner) addGroup("Sopar", SLOTS.dinner, ok);
+    if (day.lunch) addGroup("Dinar", slotList(day.lunch), ok);
+    if (day.dinner) addGroup("Sopar", slotList(day.dinner), ok);
 
     if (timeSelect.options.length === 1) {
       placeholder.textContent = "No queden hores avui";
@@ -237,10 +264,11 @@
 
     placeholder.textContent = "Selecciona hora...";
     timeSelect.disabled = false;
-    setHint(day.dinner ? "Obert per dinar i per sopar." : "Aquest dia nom\u00E9s obrim per dinar.");
+    setHint(day.lunch && day.dinner ? "Obert per dinar i per sopar." : day.lunch ? "Aquest dia nom\u00E9s obrim per dinar." : "Aquest dia nom\u00E9s obrim per sopar.");
   }
 
   dateInput.addEventListener("change", updateTimes);
+  window.__tocUpdateTimes = function () { var keep = timeSelect.value; updateTimes(); if (keep) timeSelect.value = keep; };
   updateTimes();
 
   /* Si s'escriu als comentaris, cal el permis expres per a dades de salut */

@@ -1,0 +1,740 @@
+{
+ "menu": {
+  "categories": [
+   {
+    "id": "compartir",
+    "title": "Per compartir",
+    "note": "",
+    "groups": [
+     {
+      "title": "",
+      "items": [
+       {
+        "name": "Pa de coca amb tomàquet",
+        "sub": "",
+        "desc": "",
+        "price": "3,50",
+        "allergens": [
+         "Gluten"
+        ]
+       },
+       {
+        "name": "Espatlla ibèrica",
+        "sub": "",
+        "desc": "",
+        "price": "18,00",
+        "allergens": []
+       },
+       {
+        "name": "Matrimoni de gildes",
+        "sub": "",
+        "desc": "",
+        "price": "3,50",
+        "allergens": []
+       },
+       {
+        "name": "Piparres dolces-picants",
+        "sub": "",
+        "desc": "",
+        "price": "3,00",
+        "allergens": []
+       },
+       {
+        "name": "Sardina fumada amb oli de cibulet",
+        "sub": "",
+        "desc": "",
+        "price": "7,00",
+        "allergens": [
+         "Peix"
+        ]
+       },
+       {
+        "name": "Taula de formatges de la terra",
+        "sub": "",
+        "desc": "",
+        "price": "15,50",
+        "allergens": [
+         "Fruits de closca",
+         "Lactis",
+         "Gluten"
+        ]
+       },
+       {
+        "name": "Croqueta XL de pernil i pollastre",
+        "sub": "",
+        "desc": "",
+        "price": "2,50",
+        "allergens": [
+         "Gluten",
+         "Lactis"
+        ]
+       },
+       {
+        "name": "Croqueta de bacallà i alls tendres",
+        "sub": "",
+        "desc": "",
+        "price": "1,80",
+        "allergens": [
+         "Peix",
+         "Gluten",
+         "Lactis"
+        ]
+       },
+       {
+        "name": "Morro fregit",
+        "sub": "",
+        "desc": "",
+        "price": "7,50",
+        "allergens": [
+         "Gluten"
+        ]
+       },
+       {
+        "name": "Toc de patates",
+        "sub": "",
+        "desc": "",
+        "price": "7,00",
+        "allergens": [
+         "Gluten",
+         "Fruits de closca",
+         "Tramussos"
+        ]
+       },
+       {
+        "name": "Toc Toc de patates",
+        "sub": "",
+        "desc": "",
+        "price": "7,50",
+        "allergens": [
+         "Gluten",
+         "Fruits de closca",
+         "Tramussos"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "seguim",
+    "title": "Seguim compartint?",
+    "note": "",
+    "groups": [
+     {
+      "title": "",
+      "items": [
+       {
+        "name": "Ensaladilla feta a casa amb arengada",
+        "sub": "",
+        "desc": "",
+        "price": "8,50",
+        "allergens": [
+         "Peix",
+         "Tramussos",
+         "Soja"
+        ]
+       },
+       {
+        "name": "Amanida de tomàquet amb ventresca",
+        "sub": "",
+        "desc": "",
+        "price": "12,00",
+        "allergens": [
+         "Peix"
+        ]
+       },
+       {
+        "name": "Flors de carxofa amb picada i cruixent de porc",
+        "sub": "",
+        "desc": "",
+        "price": "13,00",
+        "allergens": [
+         "Gluten",
+         "Fruits de closca",
+         "Sulfits"
+        ]
+       },
+       {
+        "name": "Albergínia rostida, formatge de cabra i garrapinyades",
+        "sub": "",
+        "desc": "",
+        "price": "12,50",
+        "allergens": [
+         "Lactis",
+         "Fruits de closca",
+         "Sulfits"
+        ]
+       },
+       {
+        "name": "Steak tartar de vedella",
+        "sub": "",
+        "desc": "",
+        "price": "18,00",
+        "allergens": [
+         "Peix",
+         "Gluten",
+         "Tramussos",
+         "Mostassa"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "brasa",
+    "title": "Brasa",
+    "note": "",
+    "groups": [
+     {
+      "title": "",
+      "items": [
+       {
+        "name": "«Lagarto» 100% Duroc",
+        "sub": "",
+        "desc": "",
+        "price": "17,50",
+        "allergens": []
+       },
+       {
+        "name": "Xurrasco a baixa temperatura",
+        "sub": "",
+        "desc": "",
+        "price": "19,00",
+        "allergens": [
+         "Gluten"
+        ]
+       },
+       {
+        "name": "Picanya madurada",
+        "sub": "",
+        "desc": "",
+        "price": "18,00",
+        "allergens": []
+       },
+       {
+        "name": "Entrecot de vedella madurada 300 g",
+        "sub": "",
+        "desc": "",
+        "price": "21,00",
+        "allergens": []
+       },
+       {
+        "name": "Entrecot de vedella madurada 500 g",
+        "sub": "",
+        "desc": "",
+        "price": "24,00",
+        "allergens": []
+       },
+       {
+        "name": "Filet de vedella frisona",
+        "sub": "",
+        "desc": "",
+        "price": "25,00",
+        "allergens": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "carns",
+    "title": "Carns",
+    "note": "",
+    "groups": [
+     {
+      "title": "",
+      "items": [
+       {
+        "name": "Fricandó de vedella amb trompetes de la mort",
+        "sub": "",
+        "desc": "",
+        "price": "17,00",
+        "allergens": [
+         "Sulfits",
+         "Api"
+        ]
+       },
+       {
+        "name": "Sorpresa d'ibèric amb bolets de temporada",
+        "sub": "",
+        "desc": "",
+        "price": "16,00",
+        "allergens": [
+         "Sulfits"
+        ]
+       },
+       {
+        "name": "Melós de vedella amb parmentier de patata trufada",
+        "sub": "",
+        "desc": "",
+        "price": "19,50",
+        "allergens": [
+         "Fruits de closca",
+         "Lactis"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "peixos",
+    "title": "Peixos",
+    "note": "",
+    "groups": [
+     {
+      "title": "",
+      "items": [
+       {
+        "name": "Llom de bacallà a la mel",
+        "sub": "",
+        "desc": "",
+        "price": "17,00",
+        "allergens": [
+         "Sulfits",
+         "Peix",
+         "Gluten"
+        ]
+       },
+       {
+        "name": "Suprema de corball amb almadroc fumat",
+        "sub": "",
+        "desc": "",
+        "price": "19,50",
+        "allergens": [
+         "Lactis",
+         "Ous",
+         "Peix"
+        ]
+       },
+       {
+        "name": "Calamar a la planxa amb salsa de tinta",
+        "sub": "",
+        "desc": "",
+        "price": "15,50",
+        "allergens": [
+         "Mol·luscs",
+         "Crustacis",
+         "Sulfits"
+        ]
+       },
+       {
+        "name": "Gambes a la planxa",
+        "sub": "",
+        "desc": "",
+        "price": "16,00",
+        "allergens": [
+         "Crustacis"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "dolcos",
+    "title": "Els dolços",
+    "note": "",
+    "groups": [
+     {
+      "title": "",
+      "items": [
+       {
+        "name": "Crema catalana amb maduixes",
+        "sub": "",
+        "desc": "",
+        "price": "6,00",
+        "allergens": [
+         "Lactis",
+         "Ous"
+        ]
+       },
+       {
+        "name": "Pinya escalivada amb vainilla",
+        "sub": "",
+        "desc": "",
+        "price": "5,50",
+        "allergens": [
+         "Lactis",
+         "Ous"
+        ]
+       },
+       {
+        "name": "Mató amb mel d'Osona i nous",
+        "sub": "",
+        "desc": "",
+        "price": "6,00",
+        "allergens": [
+         "Lactis",
+         "Fruits de closca"
+        ]
+       },
+       {
+        "name": "Pastís de formatge de cabra",
+        "sub": "",
+        "desc": "",
+        "price": "6,00",
+        "allergens": [
+         "Lactis",
+         "Ous"
+        ]
+       },
+       {
+        "name": "Carrot cake",
+        "sub": "",
+        "desc": "",
+        "price": "6,00",
+        "allergens": [
+         "Ous",
+         "Lactis",
+         "Gluten",
+         "Fruits de closca"
+        ]
+       },
+       {
+        "name": "Brownie de xocolata amb més xocolata",
+        "sub": "",
+        "desc": "",
+        "price": "6,00",
+        "allergens": [
+         "Ous",
+         "Lactis",
+         "Gluten",
+         "Fruits de closca"
+        ]
+       },
+       {
+        "name": "Tarta Tatin amb gelat de vainilla",
+        "sub": "",
+        "desc": "",
+        "price": "7,00",
+        "allergens": [
+         "Ous",
+         "Lactis"
+        ]
+       },
+       {
+        "name": "Pregunta pels gelats…",
+        "sub": "",
+        "desc": "",
+        "price": "5,00",
+        "allergens": [
+         "Lactis",
+         "Ous"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "suggeriments",
+    "title": "Suggeriments",
+    "note": "Per avui tenim… Els suggeriments canvien segons el mercat i la temporada: pregunta'ns-els a taula.",
+    "groups": [
+     {
+      "title": "",
+      "items": [
+       {
+        "name": "Trinxat de col i patata amb ou ferrat, botifarra negra i tòfona",
+        "sub": "",
+        "desc": "",
+        "price": "12,50",
+        "allergens": []
+       },
+       {
+        "name": "Morro i orella a la cassola amb gambes",
+        "sub": "",
+        "desc": "",
+        "price": "14,00",
+        "allergens": []
+       },
+       {
+        "name": "Mandonguilles de tela guisades amb sèpia",
+        "sub": "",
+        "desc": "",
+        "price": "15,50",
+        "allergens": []
+       },
+       {
+        "name": "Peus de porc farcits de pera i gambes saltades",
+        "sub": "",
+        "desc": "",
+        "price": "16,00",
+        "allergens": []
+       },
+       {
+        "name": "Bacallà amb samfaina i allioli de formatge fumat",
+        "sub": "",
+        "desc": "",
+        "price": "17,00",
+        "allergens": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "celler",
+    "title": "Celler",
+    "note": "",
+    "groups": [
+     {
+      "title": "Vi blanc",
+      "items": [
+       {
+        "name": "Groc d'àmfora",
+        "sub": "D.O. Empordà",
+        "desc": "Garnatxa blanca, macabeu i garnatxa roja. Criança en àmfores de fang.",
+        "price": "19,00",
+        "allergens": []
+       },
+       {
+        "name": "Honeymoon",
+        "sub": "D.O. Penedès",
+        "desc": "Parellada. Jove i afruitat, lleugerament golós.",
+        "price": "17,00",
+        "allergens": []
+       },
+       {
+        "name": "Ipsis Chardonnay",
+        "sub": "D.O. Tarragona",
+        "desc": "Chardonnay. Fresc, equilibrat i cítric.",
+        "price": "14,00",
+        "allergens": []
+       },
+       {
+        "name": "El Terrat",
+        "sub": "D.O. Tarragona",
+        "desc": "Macabeu i moscat. Aromes florals i de fruita blanca.",
+        "price": "15,00",
+        "allergens": []
+       },
+       {
+        "name": "La Diferenta",
+        "sub": "D.O. Pla de Bages",
+        "desc": "Sumoll i macabeu. Cítric, amb molt bona acidesa.",
+        "price": "21,00",
+        "allergens": []
+       },
+       {
+        "name": "Sisquera Selecció",
+        "sub": "D.O. Terra Alta",
+        "desc": "Macabeu i garnatxa blanca. Untuós i llarg en boca.",
+        "price": "17,00",
+        "allergens": []
+       },
+       {
+        "name": "Calabruix",
+        "sub": "D.O. Terra Alta",
+        "desc": "Garnatxa blanca. Cítric i versàtil.",
+        "price": "15,00",
+        "allergens": []
+       }
+      ]
+     },
+     {
+      "title": "Vi rosat",
+      "items": [
+       {
+        "name": "Rosat Vendrell Rived",
+        "sub": "D.O. Montsant",
+        "desc": "Garnatxa negra. Molt fresc i sec.",
+        "price": "15,00",
+        "allergens": []
+       },
+       {
+        "name": "Rosa d'àmfora",
+        "sub": "D.O. Empordà",
+        "desc": "Carinyena roja. Aromàtic i cítric.",
+        "price": "20,00",
+        "allergens": []
+       }
+      ]
+     },
+     {
+      "title": "Vi negre",
+      "items": [
+       {
+        "name": "Terra Eixuta",
+        "sub": "D.O. Terra Alta",
+        "desc": "Garnatxa negra. Estructurat, amb records de terra i regalèssia.",
+        "price": "17,00",
+        "allergens": []
+       },
+       {
+        "name": "L'Arlequí",
+        "sub": "D.O. Alt Camp",
+        "desc": "Ull de llebre, cabernet i garnatxa. Amb cos i sedós en boca.",
+        "price": "23,00",
+        "allergens": []
+       },
+       {
+        "name": "Serè",
+        "sub": "D.O. Montsant",
+        "desc": "Garnatxa negra i carinyena. Fresc i amable en boca.",
+        "price": "15,00",
+        "allergens": []
+       },
+       {
+        "name": "Solà Fred",
+        "sub": "D.O. Montsant",
+        "desc": "Carinyena negra. Jove, molt fresc i voluminós en boca.",
+        "price": "13,00",
+        "allergens": []
+       },
+       {
+        "name": "La Servera",
+        "sub": "D.O. Montsant",
+        "desc": "Garnatxa negra. Intens en fruita vermella, postgust llarg.",
+        "price": "19,00",
+        "allergens": []
+       },
+       {
+        "name": "Ritme",
+        "sub": "D.O.Q. Priorat",
+        "desc": "Garnatxa negra i carinyena. Potent en boca i molt estructurat.",
+        "price": "25,00",
+        "allergens": []
+       },
+       {
+        "name": "Secrets de Salgars",
+        "sub": "D.O. Costers del Segre",
+        "desc": "Cabernet, garnatxa i ull de llebre. Suau i persistent en boca.",
+        "price": "21,00",
+        "allergens": []
+       },
+       {
+        "name": "Domenio Trepat",
+        "sub": "D.O. Conca de Barberà",
+        "desc": "Trepat. Complex, fresc i amb molta personalitat.",
+        "price": "24,00",
+        "allergens": []
+       }
+      ]
+     },
+     {
+      "title": "Escumosos",
+      "items": [
+       {
+        "name": "Portium Brut Nature",
+        "sub": "",
+        "desc": "Xarel·lo, macabeu i parellada. Sec, net i fresc.",
+        "price": "15,00",
+        "allergens": []
+       },
+       {
+        "name": "Les Eretes Reserva",
+        "sub": "Corpinnat",
+        "desc": "Xarel·lo i macabeu. Sec, amb un final llarg i salí.",
+        "price": "23,00",
+        "allergens": []
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "hours": {
+  "days": {
+   "0": {
+    "lunch": {
+     "from": "13:00",
+     "to": "15:30",
+     "last": "14:30"
+    },
+    "dinner": null
+   },
+   "1": {
+    "lunch": null,
+    "dinner": null
+   },
+   "2": {
+    "lunch": {
+     "from": "13:00",
+     "to": "15:30",
+     "last": "14:30"
+    },
+    "dinner": null
+   },
+   "3": {
+    "lunch": {
+     "from": "13:00",
+     "to": "15:30",
+     "last": "14:30"
+    },
+    "dinner": null
+   },
+   "4": {
+    "lunch": {
+     "from": "13:00",
+     "to": "15:30",
+     "last": "14:30"
+    },
+    "dinner": {
+     "from": "20:30",
+     "to": "23:30",
+     "last": "22:00"
+    }
+   },
+   "5": {
+    "lunch": {
+     "from": "13:00",
+     "to": "15:30",
+     "last": "14:30"
+    },
+    "dinner": {
+     "from": "20:30",
+     "to": "23:30",
+     "last": "22:00"
+    }
+   },
+   "6": {
+    "lunch": {
+     "from": "13:00",
+     "to": "15:30",
+     "last": "14:30"
+    },
+    "dinner": {
+     "from": "20:30",
+     "to": "23:30",
+     "last": "22:00"
+    }
+   }
+  }
+ },
+ "contact": {
+  "phone": "+34 613 32 10 37",
+  "whatsapp": "34613321037",
+  "address1": "Carrer de Sant Miquel dels Sants, 5",
+  "address2": "08500 Vic, Barcelona",
+  "instagram": "tocalaterra.restaurant"
+ },
+ "texts": {
+  "notice": "",
+  "hero_lead": "Cuina de proximitat al barri antic de Vic.",
+  "welcome_title": "Fusta, caliu i bon menjar",
+  "welcome_text": "Cuinem amb producte de proximitat en un espai íntim de fusta i pedra. El *bon vivant* aplicat a la cuina més autèntica.",
+  "book_title": "Et guardem taula?",
+  "book_text": "Carrer de Sant Miquel dels Sants, 5, Vic. Recomanem reservar, sobretot els caps de setmana.",
+  "about_title": "El *bon vivant* aplicat a la cuina de proximitat",
+  "about_text": "A **Toc a la Terra** celebrem els sabors autèntics amb ingredients seleccionats de productors locals. Hem pensat l'espai per oferir una atmosfera acollidora, íntima i relaxada.\n\nAmb fusta natural, parets de pedra recuperades i una il·luminació càlida pensada amb cura, volem que cada àpat sigui un moment especial per gaudir en bona companyia.",
+  "footer_text": "Cuina de proximitat, fusta, pedra i caliu al barri antic de Vic.",
+  "gallery_title": "De la nostra cuina"
+ },
+ "theme": {
+  "dark": "#2a1a10",
+  "paper": "#f4ede2",
+  "accent": "#e8cfae",
+  "button": "#573512",
+  "paper_accent": "#7a431d"
+ },
+ "photos": {
+  "hero": "",
+  "welcome": "",
+  "entrance": "",
+  "gallery": []
+ }
+}

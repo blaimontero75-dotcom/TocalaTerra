@@ -10,8 +10,8 @@
       [".duo > figure", "anim-photo"],
       [".duo > div > *", ""],
       [".carta-index > h2", ""],
-      [".carta-index li:nth-child(odd)", "anim anim--left"],
-      [".carta-index li:nth-child(even)", "anim anim--right"],
+      ["[data-carta-index] li:nth-child(odd)", "anim anim--left"],
+      ["[data-carta-index] li:nth-child(even)", "anim anim--right"],
       [".carta-index > a", ""],
       [".split .prose > *", ""],
       [".split__media", "anim anim--right"],
@@ -54,7 +54,7 @@
     }, { passive: true });
   })();
 
-  if (d.body.getAttribute("data-page") === "reserva") return;
+  if (["reserva", "admin"].indexOf(d.body.getAttribute("data-page")) >= 0) return;
   var dock = d.createElement("div");
   dock.className = "dock";
   dock.innerHTML = '<a class="btn btn--primary" href="reserva.html">Reservar taula</a><a class="btn btn--ghost" href="tel:+34613321037">Trucar</a>';
